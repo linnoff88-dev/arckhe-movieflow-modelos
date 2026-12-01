@@ -68,7 +68,7 @@ cards = '\n'.join(card(m) for m in D['modelos'])
 botoes = '\n'.join(f'<button type="button" data-ids="{",".join(ids)}">{E(n)}</button>' for n, ids in NECESSIDADES)
 linhas = '\n'.join(f'<tr><td><strong>{E(m["nome"])}</strong></td><td>{E(m["fabricante"])}</td><td>{E(m["duracao_max"])}</td>'
                    f'<td>{E(m["audio"])}</td><td>{E(m["destaque"])}</td></tr>' for m in D['modelos'] if m['tipo'] == 'video')
-REPO = 'https://github.com/linnoff88-dev/movieflow-modelos'
+REPO = 'https://github.com/linnoff88-dev/arckhe-movieflow-modelos'
 
 body = f"""
 <nav><div class="wrap">
@@ -292,9 +292,9 @@ head = f"""<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MovieFlow: 13 modelos — qual usar em cada cena</title>
 <meta name="description" content="Os 13 modelos de vídeo e imagem do MovieFlow (Seedance, Kling, Veo, MiniMax, Vidu, Nano Banana, GPT Image, Seedream): o que cada um faz bem, limites e quando usar.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-movieflow-modelos/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-movieflow-modelos/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-movieflow-modelos/guia/es/">
 """
 # fontes e o que mais houver entre o <title> e o <style> do template
 pre = t[t.index('<head>') + 6:t.index('<style>')]

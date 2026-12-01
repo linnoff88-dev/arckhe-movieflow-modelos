@@ -1,6 +1,6 @@
 # MovieFlow: 13 modelos
 
-[![MovieFlow: 13 modelos](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![MovieFlow: 13 modelos](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-movieflow-modelos/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ https://www.youtube.com/watch?v=0zyz-H-1qXQ (16:9) · short: https://www.youtube
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-movieflow-modelos/guia/es/**
 
 ## Los 13 modelos
 
