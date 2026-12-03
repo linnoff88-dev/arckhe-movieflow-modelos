@@ -54,4 +54,4 @@ Legend: 🧠 session with Nei · ⚙️ script · 🤖 agent.
 - `montar_guia.py` — builds `guia/index.html` from `modelos.json`.
 - `guia/` — page in Portuguese, `guia/en/`, and `guia/es/`.
 
-MIT License · [ARCKHÉ AI](https://ARCKHÉ AI)
+MIT License · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)

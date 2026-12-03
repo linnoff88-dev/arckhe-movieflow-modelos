@@ -54,4 +54,4 @@ Leyenda: 🧠 sesión con Nei · ⚙️ script · 🤖 agente.
 - `montar_guia.py` — arma `guia/index.html` a partir de `modelos.json`.
 - `guia/` — página en PT, `guia/en/` y `guia/es/`.
 
-Licencia MIT · [ARCKHÉ AI](https://ARCKHÉ AI)
+Licencia MIT · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
