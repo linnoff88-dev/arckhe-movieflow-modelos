@@ -234,9 +234,9 @@ body = f"""
 <section id="exemplos"><div class="wrap">
   <span class="chip">Exemplos</span>
   <h2>Estilos que saem do MovieFlow</h2>
-  <p class="sub">Cenas geradas na plataforma: cARCKHÉ, terror, animaçêo de feltro.</p>
+  <p class="sub">Cenas geradas na plataforma: cinema, terror, animaçêo de feltro.</p>
   <div class="ex">
-    <figure><img src="assets/ex2.jpg" alt="Casal num baile de máscaras, estilo cARCKHÉ" loading="lazy"><figcaption>CARCKHÉ: baile de máscaras com câmera e luz de filme.</figcaption></figure>
+    <figure><img src="assets/ex2.jpg" alt="Casal num baile de máscaras, estilo cinema" loading="lazy"><figcaption>Cinema: baile de máscaras com câmera e luz de filme.</figcaption></figure>
     <figure><img src="assets/ex4.jpg" alt="Cena de terror com uma noiva assombrada" loading="lazy"><figcaption>Terror: a mesma ferramenta, outro estilo.</figcaption></figure>
   </div>
 </div></section>

@@ -1,6 +1,6 @@
 # MovieFlow: 13 models
 
-[![MovieFlow: 13 models](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-movieflow-modelos/guia/en/)
+[![MovieFlow: 13 models](https://linnoff88-dev.github.io/arckhe-movieflow-modelos/guia/)](https://linnoff88-dev.github.io/arckhe-movieflow-modelos/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
