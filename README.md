@@ -54,4 +54,4 @@ Legenda: 🧠 sessão com o Nei · ⚙️ script · 🤖 agente.
 - `montar_guia.py` — monta `guia/index.html` a partir do `modelos.json`.
 - `guia/` — página em PT, `guia/en/` e `guia/es/`.
 
-Licença MIT · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-movieflow-modelos)
+Licença MIT · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-movieflow-modelos/)
